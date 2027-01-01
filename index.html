@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; media-src 'self' blob:; connect-src 'self' https://trevor-phillips-4c6d4c33.base44.app; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Danta Groups — Build Beyond (White Edition)</title>
+<meta name="description" content="Danta Groups — an innovation ecosystem building AI, robotics, CAD and experimental systems. NeuroVision BCI Smart Glass, Drishya AR and more.">
+<meta name="theme-color" content="#ffffff">
+
+
+<link rel="icon" href="/assets/logos/vt-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="/styles-white.css?v=202611200539">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"}}</script>
+</head>
+<body>
+<canvas id="dotfield" aria-hidden="true"></canvas>
+<div id="launch" class="launch">
+ <canvas id="starfield"></canvas><div class="launch-grid"></div><div class="scanlines"></div>
+ <div class="launch-brand" aria-label="Danta Groups"><svg viewBox="0 0 560 150" role="img" aria-label="Danta Groups" style="height:56px;width:auto;display:block"><text x="0" y="108" font-family="Manrope,Segoe UI,Helvetica,Arial,sans-serif" font-size="104" font-weight="800" letter-spacing="-3" fill="#111111">DANTA</text><text x="372" y="108" font-family="Manrope,Segoe UI,Helvetica,Arial,sans-serif" font-size="104" font-weight="300" letter-spacing="-3" fill="#0F766E">TECH</text></svg></div>
+ <div class="launch-card">
+  <div class="system-line"><span class="pulse"></span> DANTA GROUPS // SYSTEM TERMINAL</div>
+  <h1>ALL SYSTEMS <span>NOMINAL</span></h1>
+  <p>Innovation systems are standing by.</p>
+  <button id="launchBtn" class="launchBtn">INITIATE LAUNCH <b>↗</b></button>
+  <button id="quietBtn" class="quietBtn">ENTER QUIETLY</button>
+  <small>V-OS 03.00 // PUBLIC ACCESS // READY</small>
+ </div>
+</div>
+<div id="countdown" class="overlay hidden"><div class="countValue" id="countValue">T4</div><div class="countLabel">DANTA GROUPS LAUNCH SEQUENCE</div><div class="countRing"></div></div>
+<div id="liftoff" class="overlay hidden">
+ <div class="liftoff-stars"></div><div class="liftoff-haze"></div><div class="rocketScene">
+  <div class="rocketFly"><div class="rocket-glow"></div><div class="rocket-body"><div class="rocket-nose"></div><div class="rocket-window"></div><div class="rocket-fin left"></div><div class="rocket-fin right"></div></div>
+  <div class="engine"><i></i><i></i><i></i></div><div class="flame3d"></div><div class="smoke smoke-a"></div><div class="smoke smoke-b"></div></div><h2>LIFTOFF</h2><p>DANTA GROUPS SYSTEMS ONLINE</p>
+ </div>
+</div>
+
+<header><a class="logo" href="#home"><img src="/assets/logos/vt-icon.png" alt=""><span>DANTA <span>TECH</span></span></a>
+<nav><a href="#about">ABOUT</a><a href="#ecosystem">ECOSYSTEM</a><a href="#projects">PROJECTS</a><a href="#team">TEAM</a><a href="#collaborate">COLLABORATE</a></nav>
+</header>
+
+<main>
+<section id="home" class="hero reveal" data-voice="Welcome to Danta Groups. This is an innovation ecosystem built around one simple idea: ambitious technology should move from imagination into real, testable systems. Explore the ecosystem, the projects, and the people who want to build with us.">
+ <div class="hero-copy"><div class="eyebrow">DANTA GROUPS // INNOVATION ECOSYSTEM</div><h2>BUILD<br><em>BEYOND.</em></h2><p>Turning ambitious ideas into practical technology through AI, robotics, engineering design, digital modeling, hardware and experimentation.</p><div class="actions"><a class="primary" href="#ecosystem">EXPLORE DANTA GROUPS</a><a class="secondary" href="#projects">VIEW PROJECTS ↓</a></div></div>
+ <div id="hero3d" class="hero3d"></div><div class="ai-badge"><span></span> NEURAL SYSTEM // ONLINE</div><div class="floating-label label-a">AI / ROBOTICS / CAD</div><div class="floating-label label-b">SYSTEM 03.00</div><div class="scroll">SCROLL TO EXPLORE ↓</div><div id="greeting" class="greeting"><div class="greeting-mark">V</div><div><div class="greeting-kicker">DANTA // WELCOME</div><p id="greetingText">Hey, welcome to Danta Groups. I'm Danta. Scroll down to explore what we're building.</p></div></div>
+</section>
+<section class="vt-marquee" aria-hidden="true"><div class="vt-marquee-track">
+<span>AI SYSTEMS</span><span>•</span><span>ROBOTICS</span><span>•</span><span>HUMANOID</span><span>•</span><span>BCI TECHNOLOGY</span><span>•</span><span>AUGMENTED REALITY</span><span>•</span><span>CAD ENGINEERING</span><span>•</span><span>3D MODELING</span><span>•</span><span>CYBERNETICS</span><span>•</span>
+<span>AI SYSTEMS</span><span>•</span><span>ROBOTICS</span><span>•</span><span>HUMANOID</span><span>•</span><span>BCI TECHNOLOGY</span><span>•</span><span>AUGMENTED REALITY</span><span>•</span><span>CAD ENGINEERING</span><span>•</span><span>3D MODELING</span><span>•</span><span>CYBERNETICS</span><span>•</span>
+</div></section>
+
+<section id="about" class="split reveal" data-voice="Danta Groups is the parent innovation ecosystem. We connect project planning, artificial intelligence, robotics, engineering design, modeling, components, and experimental research into one practical workflow. The aim is not just to talk about an idea, but to design it, build it, test it, and improve it.">
+<div class="num">01</div><div><div class="eyebrow">THE IDEA</div><h2>From an idea<br>to something real.</h2><p class="lead">Imagine. Engineer. Build. Test. Repeat.</p><div class="process"><div><b>01</b><h3>IMAGINE</h3><p>Start with a problem, idea or curiosity.</p></div><div><b>02</b><h3>ENGINEER</h3><p>Design software, electronics, mechanics and workflows.</p></div><div><b>03</b><h3>BUILD</h3><p>Prototype in the real world and learn from the result.</p></div></div></div>
+</section>
+
+<section id="ecosystem" class="split reveal" data-voice="The Danta ecosystem has seven core systems. Danta AI helps turn ideas into project outputs and technical work. Danta Robotics focuses on physical robotic systems. Danta CAD supports engineering design. Danta Modeling creates three-dimensional digital assets. Danta Schooling teaches the next generation of builders through structured courses and workshops. Danta Cart organizes components and kits. Danta Labs is the experimental layer for new technologies and prototypes.">
+<div class="num">02</div><div><div class="eyebrow">THE ECOSYSTEM</div><h2>Seven systems.<br>One mission.</h2><div class="ecosystem">
+<article><span>AI</span><h3>Danta AI</h3><p>An intelligent project-building companion for coding, presentations, files, robotics help and technical workflows.</p></article>
+<article><span>RBT</span><h3>Danta Robotics</h3><p>Humanoid robots, robotic arms, autonomous vehicles and practical robotic systems.</p></article>
+<article><span>CAD</span><h3>Danta CAD</h3><p>Engineering-focused CAD workflows for mechanisms, prototypes and manufacturable designs.</p></article>
+<article><span>3D</span><h3>Danta Modeling</h3><p>3D modeling and printable digital assets for prototypes and physical builds.</p></article>
+<article><span>EDU</span><h3>Danta Schooling</h3><p>Structured courses, workshops and mentorship that turn beginners into builders across AI, robotics and engineering design.</p></article>
+<article><span>CRT</span><h3>Danta Cart</h3><p>Components, kits and project resources for builders and learners.</p></article>
+<article><span>LAB</span><h3>Danta Labs</h3><p>An experimental space for emerging technology and unconventional prototypes.</p></article>
+</div>
+<figure class="vt-ecomap vt-zoom" data-full="/assets/projects/ecosystem.jpg" data-cap="DANTA GROUPS ECOSYSTEM"><img src="/assets/projects/ecosystem-thumb.jpg" alt="Danta Groups ecosystem: AI, CAD, Modeling, Schooling, Cart, Labs and Robotics" loading="lazy"><figcaption>THE FULL DANTA ECOSYSTEM MAP &mdash; TAP TO ZOOM</figcaption></figure></div>
+</section>
+
+<section id="team" class="reveal team-section" data-voice="These are the people behind Danta Groups. The original idea came from Yash Tripathi. After that, Yash Tripathi, Bhuban Kumar Pradhan and Raghav Misra came together as a team and created Danta Groups.">
+<h2>The People Behind <em>Danta Groups</em></h2>
+<p class="muted">Scroll through: each portrait assembles live from thousands of dots.</p>
+<div class="team-grid">
+<div class="team-card"><canvas class="team-dots" data-src="/assets/team/person2.jpg" data-name="Yash Tripathi" aria-label="Dot portrait of Yash Tripathi"></canvas><div class="team-cap">01</div></div>
+<div class="team-card lift"><canvas class="team-dots" data-src="/assets/team/person3.jpg" data-name="Bhuban Kumar Pradhan" aria-label="Dot portrait of Bhuban Kumar Pradhan"></canvas><div class="team-cap">02</div></div>
+<div class="team-card"><canvas class="team-dots" data-src="/assets/team/person4.jpg" data-name="Raghav Misra" aria-label="Dot portrait of Raghav Misra"></canvas><div class="team-cap">03</div></div>
+</div>
+</section>
+<section id="projects" class="split reveal" data-voice="Here is the current Danta build log. Drishya is an AR glasses project. Jayesh, with the technical name Raptor V1, is a real-size humanoid robot. Garun is a robotic car combining obstacle avoidance and line following. Danta A.R.M.A. means Automatic Robotic Manipulation Apparatus and focuses on robotic manipulation. Danta Buddy explores robotic companion systems. Danta Infinity is the all-time AI system for conversations, presentations, documents and other productivity work.">
+<div class="num">03</div><div><div class="eyebrow">BUILD LOG</div><h2>Things we're<br>building.</h2><div id="projectsGrid" class="project-grid"></div></div>
+</section>
+
+<section id="labs" class="labs reveal" data-voice="Danta Labs is where experiments live. Some projects start with a complete specification; others start with a question. The laboratory approach is simple: explore, prototype, test, learn, and build again.">
+<div><div class="eyebrow">DANTA LABS</div><h2>Experiment.<br>Prototype.<br>Repeat.</h2><p>Not every idea begins with a roadmap. Some begin with a question.</p><a class="primary" href="#collaborate">BRING AN IDEA</a></div><div id="labs3d" class="labs3d"></div></section>
+
+<section id="collaborate" class="split reveal" data-voice="Have an idea or want to collaborate? Send your name, a contact method, and a description of what you want to build. The website stores submissions for the authorized Danta Groups console. A production deployment should publish a clear privacy notice and retain only information that is necessary.">
+<div class="num">04</div><div><div class="eyebrow">OPEN INVITATION</div><h2>Have an idea?<br>Let's build it.</h2><p class="lead">Tell us what you're thinking.</p>
+<form id="ideaForm" class="idea-form"><div class="form-grid"><label><span>01 // YOUR NAME</span><input id="ideaName" placeholder="Enter your name" required maxlength="120"></label><label><span>02 // CONTACT</span><input id="ideaContact" placeholder="Email address or phone" required maxlength="200"></label></div><label><span>03 // THE IDEA</span><textarea id="ideaBody" placeholder="Tell us what you want to build, solve or explore…" required maxlength="5000"></textarea></label><label class="check"><input id="consent" type="checkbox" required><span>I agree that Danta Groups may store this submission for collaboration purposes.</span></label><button class="primary send-idea">PREPARE EMAIL →</button><p id="formStatus"></p></form><div id="mailChoices" class="mail-choices"></div></div>
+</section>
+<section id="creators" class="poster-final reveal" aria-label="Danta Groups team poster">
+<div class="poster-frame"><img src="/assets/poster/team-poster-v2.jpg" alt="The Persons Behind Danta Groups" loading="lazy"></div>
+</section>
+</main>
+
+<footer><div class="footer-brand" aria-label="Danta Groups"><svg viewBox="0 0 560 150" role="img" aria-label="Danta Groups" style="height:44px;width:auto;display:block"><text x="0" y="108" font-family="Manrope,Segoe UI,Helvetica,Arial,sans-serif" font-size="104" font-weight="800" letter-spacing="-3" fill="#111111">DANTA</text><text x="372" y="108" font-family="Manrope,Segoe UI,Helvetica,Arial,sans-serif" font-size="104" font-weight="300" letter-spacing="-3" fill="#0F766E">TECH</text></svg></div><div><p>Innovation engineered.</p><small>© <span id="year"></span> Danta Groups</small></div><div class="footer-logos"><img src="/assets/logos/vt-icon.png" alt="Danta Groups mark"></div></footer>
+
+<script type="module" src="/app.js?v=202611200539"></script>
+<script src="/vt-demo-config.js?v=202611200539"></script>
+<script type="module" src="/app-v7.js?v=202611200539"></script>
+<script id="nv-resume-kit">
+(function(){
+  var K = '__nvResumeKit';
+  if(window[K]) return; window[K] = 1;
+
+  function forceReveal(){
+    /* 1. entry animations, loaders and curtains that gate the whole page */
+    var sel = ['#intro','.intro','#loader','.loader','#preloader','.preloader','.site-loader','#curtain','.curtain','#splash','.splash'];
+    sel.forEach(function(q){
+      document.querySelectorAll(q).forEach(function(el){
+        if(!el || el.dataset.nvDone) return;
+        el.dataset.nvDone = '1';
+        el.style.transition = 'opacity .25s ease';
+        el.style.opacity = '0';
+        el.style.pointerEvents = 'none';
+        setTimeout(function(){ el.style.display = 'none'; el.setAttribute('aria-hidden','true'); }, 260);
+      });
+    });
+    /* 2. scroll / modal locks left behind by a frozen tab */
+    document.documentElement.style.overflow = '';
+    document.body.style.overflow = '';
+    ['locked','no-scroll','noscroll','menu-open','modal-open','is-loading','loading','hidden-all'].forEach(function(c){
+      document.body.classList.remove(c); document.documentElement.classList.remove(c);
+    });
+    /* 3. layout containers stuck at opacity 0 because a scroll observer never fired */
+    document.querySelectorAll('main,section,header,footer,.wrap,.hero,.hero-inner,.page,.content').forEach(function(el){
+      var s = getComputedStyle(el);
+      if(parseFloat(s.opacity) === 0 || s.visibility === 'hidden'){
+        el.style.opacity = '1'; el.style.visibility = 'visible';
+      }
+    });
+  }
+
+  function wake(){
+    try{ window.dispatchEvent(new Event('resize')); }catch(e){}
+    try{ window.dispatchEvent(new Event('scroll')); }catch(e){}
+    try{ document.dispatchEvent(new Event('nv:resume')); }catch(e){}
+    if(typeof window.__nvResume === 'function'){ try{ window.__nvResume(); }catch(e){} }
+  }
+
+  function canvasGuard(){
+    var list = document.querySelectorAll('canvas');
+    for(var i=0;i<list.length;i++){
+      var c = list[i];
+      if(c[K]) continue;
+      c[K] = 1;
+      c.addEventListener('webglcontextlost', function(e){ e.preventDefault(); this.setAttribute('data-gl-lost','1'); }, false);
+      c.addEventListener('webglcontextrestored', function(){ this.removeAttribute('data-gl-lost'); wake(); }, false);
+    }
+  }
+
+  window.addEventListener('pageshow', function(e){
+    if(e.persisted){ forceReveal(); setTimeout(wake, 60); setTimeout(canvasGuard, 120); }
+  }, false);
+
+  document.addEventListener('visibilitychange', function(){
+    if(document.visibilityState === 'visible'){
+      canvasGuard(); wake();
+      setTimeout(forceReveal, 900);
+    }
+  }, false);
+
+  window.addEventListener('load', function(){
+    try{ sessionStorage.setItem('nv-seen','1'); }catch(e){}
+    canvasGuard();
+  });
+
+  /* last resort: never leave the visitor on a blank page */
+  setTimeout(function(){ if(document.visibilityState === 'visible') forceReveal(); }, 5000);
+  window.__nvForceReveal = forceReveal;
+})();
+
+</script>
+</body></html>
